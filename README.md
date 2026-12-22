@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohamed Chawki Frigui 👋</h1>
+<!-- <h1 align="center">Hi, I'm Mohamed Chawki Frigui 👋</h1>
 
 <h3 align="center">
   Cybersecurity Engineer | Aspiring SOC Analyst
@@ -13,7 +13,10 @@
 </p>
 
 ---
-
+-->
+<p align="center">
+  <img src="./banner.png" alt="Mohamed Chawki Frigui — Cybersecurity Engineer" width="100%" />
+</p>
 ## 👨‍💻 About Me
 
 I am a recent cybersecurity engineering graduate with a strong
