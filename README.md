@@ -15,7 +15,7 @@
 ---
 -->
 <p align="center">
-  <img src="./banner.png" alt="Mohamed Chawki Frigui — Cybersecurity Engineer" width="100%" />
+  <img src="./Banner.png" alt="Mohamed Chawki Frigui — Cybersecurity Engineer" width="100%" />
 </p>
 ## 👨‍💻 About Me
 
